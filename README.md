@@ -37,6 +37,19 @@ O manual do usuário em PDF acompanha cada versão, junto do executável, em
 *Assets*. O manual da versão 1.05 está na release
 [v1.05](https://github.com/Acquanativa-Monitoramento-Ambiental/acquaSmart/releases/tag/v1.05).
 
+## Onde comprar
+
+Sensores e acessórios para usar com o AcquaSmart, na
+[loja Acquanativa](https://loja-acquanativa.com.br/):
+
+- [Sondas AcquaSensor](https://loja-acquanativa.com.br/categoria-produto/sondas/) (pH, OD, condutividade, ORP, turbidez, CO₂ e outras)
+- [Conversor USB–RS485](https://loja-acquanativa.com.br/produto/consumivel-usb-rs485/), para ligar o sensor ao computador
+- [Fonte de alimentação 12–24 Vdc](https://loja-acquanativa.com.br/produto/consumivel-fonte-acquasensor/)
+- [Soluções de calibração](https://loja-acquanativa.com.br/categoria-produto/consumiveis/)
+
+Manuais dos sensores e exemplos de código em Python (Modbus RTU):
+[acquanativa-monitoramento-ambiental.github.io/manuais](https://acquanativa-monitoramento-ambiental.github.io/manuais/).
+
 ## Suporte
 
 Dúvidas, problemas ou sugestões: **suporte@acquanativa.com.br**.
